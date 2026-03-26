@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fadeScrollbars="false"
+    android:isScrollContainer="true"
+    android:orientation="vertical"
+    android:scrollbarAlwaysDrawVerticalTrack="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ocena filmu"
+            android:textAlignment="center"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Podpis osoby oceniającej"
+            android:textAlignment="center" />
+
+        <EditText
+            android:id="@+id/etReviewerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Wpisz swoję imię"
+            android:inputType="text"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kategoria filmu"
+            android:textAlignment="center" />
+
+        <RadioGroup
+            android:id="@+id/rgCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbAction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Akcja" />
+
+            <RadioButton
+                android:id="@+id/rbComedy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Komedia" />
+
+            <RadioButton
+                android:id="@+id/rbDrama"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dramat" />
+
+            <RadioButton
+                android:id="@+id/rbSciFi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sci-Fi" />
+
+            <TextView
+                android:id="@+id/tvCategoryError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#FB0B0B" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Twoja ocena"
+            android:textAlignment="center" />
+
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:numStars="5" />
+
+        <TextView
+            android:id="@+id/tvRatingError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FF0000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Film był:"
+            android:textAlignment="center" />
+
+        <CheckBox
+            android:id="@+id/cbFunny"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Zabawny" />
+
+        <CheckBox
+            android:id="@+id/cbEngaging"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wciągający" />
+
+        <CheckBox
+            android:id="@+id/cbWellShot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dobrze nakręcony" />
+
+        <CheckBox
+            android:id="@+id/cbEmotional"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emocjonujący" />
+
+        <Switch
+            android:id="@+id/swRecomend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Poleciłbym znajomym" />
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Zatwierdź ocenę" />
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wyczyść" />
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rezygnacja" />
+    </LinearLayout>
+
+</ScrollView>
